@@ -1,0 +1,84 @@
+{
+  "name": "Suggest an improvement",
+  "description": "Describe a training need or a useful improvement.",
+  "title": "[Suggestion] ",
+  "labels": [
+    "enhancement",
+    "needs-triage"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "This report is public. Do not include your account email, credentials or private flight/location data. Request test access privately from Tal through the channel where you joined."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "problem",
+      "attributes": {
+        "label": "Training task and problem",
+        "description": "What are you trying to practice, and what gets in the way?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "proposal",
+      "attributes": {
+        "label": "Suggested improvement"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "value",
+      "attributes": {
+        "label": "How would this help?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "platform",
+      "attributes": {
+        "label": "Platform",
+        "options": [
+          "iOS / iPadOS",
+          "Android",
+          "Both"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "qualification",
+      "attributes": {
+        "label": "Pilot qualification (optional)",
+        "placeholder": "Example: PPL, instrument student, IR, CFII \u2014 no licence number"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "alternatives",
+      "attributes": {
+        "label": "Current workaround or additional context"
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

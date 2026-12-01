@@ -1,0 +1,128 @@
+{
+  "name": "Report a bug",
+  "description": "Report a reproducible problem with InFlight IR.",
+  "title": "[Bug] ",
+  "labels": [
+    "bug",
+    "needs-triage"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "This report is public. Do not include your account email, credentials or private flight/location data. Request test access privately from Tal through the channel where you joined."
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "platform",
+      "attributes": {
+        "label": "Platform",
+        "options": [
+          "iOS / iPadOS",
+          "Android"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "device",
+      "attributes": {
+        "label": "Device and OS version",
+        "placeholder": "Example: iPhone 15, iOS 18.6"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "version",
+      "attributes": {
+        "label": "InFlight IR version/build",
+        "placeholder": "Version and build from app settings or store listing"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "area",
+      "attributes": {
+        "label": "Affected feature",
+        "options": [
+          "VOR simulation",
+          "ILS simulation",
+          "FAF options",
+          "Approach-chart generation",
+          "Account / sign-in (no personal details)",
+          "Other"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "steps",
+      "attributes": {
+        "label": "Steps to reproduce",
+        "placeholder": "1. Open\u2026\n2. Select\u2026\n3. Observe\u2026"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "expected",
+      "attributes": {
+        "label": "Expected result"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "actual",
+      "attributes": {
+        "label": "Actual result"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "frequency",
+      "attributes": {
+        "label": "How often does it happen?",
+        "options": [
+          "Every time",
+          "Sometimes",
+          "Only once so far"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Screenshots or additional context",
+        "description": "Optional. Redact personal data, email addresses and flight tracks before attaching."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}
